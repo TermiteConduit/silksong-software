@@ -1,0 +1,9 @@
+{
+  "name": "silksong",
+  "version": "1.6.1",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "rev": "kvhx-2164"
+}

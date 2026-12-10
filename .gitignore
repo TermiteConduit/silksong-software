@@ -1,0 +1,7 @@
+# 59ev-ece928
+vendor/
+Thumbs.db
+composer.lock
+node_modules/
+.DS_Store
+# j6f2-c267

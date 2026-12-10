@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "SilksongSoftware": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "rev": "tg8c-486b"
+}

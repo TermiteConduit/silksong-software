@@ -1,0 +1,15 @@
+{
+  "build": "59ev-ece928",
+  "stack": [
+    "javascript",
+    "php",
+    "rust"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 801,
+  "rev": "jbk9-9ce7"
+}

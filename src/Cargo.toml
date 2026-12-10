@@ -1,0 +1,7 @@
+[package]
+name = "silksong_software"
+version = "0.4.7"
+edition = "2021"
+
+[dependencies]
+# hnv3-fe65
